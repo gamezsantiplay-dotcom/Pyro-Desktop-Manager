@@ -1,5 +1,7 @@
 {
   "schema": 1,
   "channel": "alpha",
-  "release": null
+  "release": {
+    "version": "0.9.1"
+  }
 }
